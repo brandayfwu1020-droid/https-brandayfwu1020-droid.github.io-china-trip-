@@ -3,7 +3,7 @@
  * saved copy (works with no signal / no VPN), and quietly checks for a newer version in the
  * background. If anything changed, the page is told so it can offer a "Refresh" button.
  */
-const CACHE = 'china-trip-v1';
+const CACHE = 'china-trip-v2';
 const FILES = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',

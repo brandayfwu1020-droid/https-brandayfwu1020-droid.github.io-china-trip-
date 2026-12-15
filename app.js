@@ -12,7 +12,7 @@ const enc = encodeURIComponent;
 
 const CJK = /[㐀-鿿]/;
 // 'Qixinggang 七星岗 + Tongyuanmen 通远门' -> 'Qixinggang + Tongyuanmen'
-const enPart = (s) => String(s || '').replace(/[\u3400-\u9fff（）·]+/g, ' ').replace(/\s+/g, ' ').replace(/[\s/+-]+$/, '').trim() || s;
+const enPart = (s) => String(s || '').replace(/[0-9]*[\u3400-\u9fff（）·]+(?:[0-9]+[\u3400-\u9fff（）·]+)*/g, ' ').replace(/\s+/g, ' ').replace(/\s+([,&])/g, (m, c) => (c === ',' ? ',' : ' &')).replace(/[\s/+-]+$/, '').trim() || s;
 const zhPart = (s) => { const i = String(s || '').search(CJK); return i < 0 ? null : s.slice(i).trim(); };
 
 const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -46,7 +46,7 @@ const CAT_LABEL = { sight: 'Sight', shopping: 'Shopping', park: 'Park', nightlif
 const CAT_KIND = { restaurant: 'meal', hotel: 'hotel' };
 const MODE = {
   taxi: ['taxi', 'Taxi / DiDi'], metro: ['metro', 'Metro'], walk: ['walk', 'Walk'], bike: ['bike', 'Shared bike'],
-  bus: ['bus', 'Shuttle / bus'], flight: ['flight', 'Flight'], train: ['train', 'Train'],
+  bus: ['bus', 'Shuttle / bus'], tram: ['metro', 'Tram (Ding Ding)'], flight: ['flight', 'Flight'], train: ['train', 'Train'],
   'train/bus': ['train', 'Train or bus'], tbd: ['route', 'To be decided'],
 };
 
@@ -253,7 +253,7 @@ function mealLabel(time) {
 }
 
 function kindLabel(it, p) {
-  if (it.kind === 'meal') return mealLabel(it.time);
+  if (it.kind === 'meal') return /snack|dessert|egg tart|caf[eé]/i.test(it.title) ? 'Snack' : mealLabel(it.time);
   if (it.kind === 'hotel') return 'Hotel';
   if (it.kind === 'activity') return 'Free time';
   return CAT_LABEL[p?.category] || 'Stop';
@@ -283,7 +283,7 @@ function stopHTML(it) {
     ? `<button class="tl-title" data-place="${p.id}">${esc(title)}</button>`
     : `<div class="tl-title">${esc(title)}</div>`;
   const opts = it.optionIds.map((id) => S.places[id]).filter(Boolean);
-  const optLabel = it.kind === 'meal' ? (opts.length > 1 ? 'Pick one' : 'Restaurant') : 'Eat here';
+  const optLabel = it.kind === 'meal' ? (opts.length > 1 ? (/ & /.test(it.title) && opts.every((o) => o.nameZh && it.title.includes(o.nameZh)) ? 'Stops' : 'Pick one') : 'Restaurant') : 'Eat here';
   const getThere = it.getThere && it.kind !== 'hotel' ? `<p class="tl-details clamp"><b>Getting there:</b> ${esc(it.getThere)}</p>` : '';
   const kindCls = it.kind === 'destination' && p ? (CAT_KIND[p.category] ? `k-${CAT_KIND[p.category]}` : 'k-destination') : `k-${it.kind}`;
   return `<li class="tl ${kindCls}" id="it-${it.id}">
