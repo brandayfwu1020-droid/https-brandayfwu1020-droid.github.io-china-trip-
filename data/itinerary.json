@@ -1,10 +1,427 @@
 {
- "2026-12-20": {
-  "city": "Shenzhen",
+ "2026-12-18": {
+  "city": "Hong Kong",
   "cities": [
+   "Hong Kong"
+  ],
+  "items": [
+   {
+    "id": "2026-12-18-00",
+    "time": {
+     "start": "20:15",
+     "end": "21:15",
+     "approx": false,
+     "label": null
+    },
+    "title": "Airport → The Mira Hong Kong 美丽华酒店",
+    "titleZh": "美丽华酒店",
+    "duration": "1 hr",
+    "details": "🚇 Airport Express 机场快线 to Kowloon Station 九龙站, then 🚕 taxi to the hotel (Nathan Road 弥敦道, Tsim Sha Tsui 尖沙咀). With lots of bags, just take a taxi the whole way.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "hotel-mira-hk",
+    "optionIds": [],
+    "modes": [
+     "metro",
+     "taxi"
+    ],
+    "kind": "transport"
+   },
+   {
+    "id": "2026-12-18-01",
+    "time": {
+     "start": "21:15",
+     "end": "21:45",
+     "approx": false,
+     "label": null
+    },
+    "title": "Hotel check-in / drop bags",
+    "titleZh": null,
+    "duration": "30 min",
+    "details": "Drop the bags and head out. The late-night spots are around Jordan 佐敦 / Yau Ma Tei 油麻地.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "hotel-mira-hk",
+    "optionIds": [],
+    "modes": [],
+    "kind": "hotel"
+   },
+   {
+    "id": "2026-12-18-02",
+    "time": {
+     "start": "21:45",
+     "end": "23:30",
+     "approx": false,
+     "label": null
+    },
+    "title": "Late-night dessert & snacks",
+    "titleZh": null,
+    "duration": "1.5–2 hr",
+    "details": "Pick one or two: Kai Kai Dessert 佳佳甜品 / Temple Street beef offal 庙街牛杂 / Ying Kee noodles 英记油渣面 / Fai Kee 徽记. No need to do them all.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [
+     "kai-kai-dessert",
+     "temple-street-beef-offal",
+     "ying-kee-noodles",
+     "fai-kee"
+    ],
+    "modes": [],
+    "kind": "meal"
+   }
+  ]
+ },
+ "2026-12-19": {
+  "city": "Hong Kong",
+  "cities": [
+   "Hong Kong"
+  ],
+  "items": [
+   {
+    "id": "2026-12-19-03",
+    "time": {
+     "start": "08:30",
+     "end": "08:50",
+     "approx": false,
+     "label": null
+    },
+    "title": "The Mira → London Restaurant 伦敦大酒楼",
+    "titleZh": "伦敦大酒楼",
+    "duration": "20 min",
+    "details": "🚇 MTR Tsim Sha Tsui → Mong Kok, or 🚕 taxi (~15 min).",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "london-restaurant",
+    "optionIds": [],
+    "modes": [
+     "metro",
+     "taxi"
+    ],
+    "kind": "transport"
+   },
+   {
+    "id": "2026-12-19-04",
+    "time": {
+     "start": "08:50",
+     "end": "10:15",
+     "approx": false,
+     "label": null
+    },
+    "title": "Dim sum breakfast – London Restaurant 伦敦大酒楼",
+    "titleZh": "伦敦大酒楼",
+    "duration": "1.5 hr",
+    "details": "Old-school dim sum hall in Mong Kok.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "london-restaurant",
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-19-05",
+    "time": {
+     "start": "10:15",
+     "end": "11:00",
+     "approx": false,
+     "label": null
+    },
+    "title": "Twemco watch & clock shop",
+    "titleZh": null,
+    "duration": "45 min",
+    "details": "Classic Hong Kong flip-clock and watch brand. Confirm the shop address and opening hours before going.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "twemco",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-19-06",
+    "time": {
+     "start": "11:00",
+     "end": "11:15",
+     "approx": false,
+     "label": null
+    },
+    "title": "Mong Kok MTR Station 旺角站 photos",
+    "titleZh": "旺角站",
+    "duration": "15 min",
+    "details": "🚶 Photo stop at Mong Kok station.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "mong-kok-mtr-station",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-19-07",
+    "time": {
+     "start": "11:15",
+     "end": "12:15",
+     "approx": false,
+     "label": null
+    },
+    "title": "Ladies' Market 女人街, Tung Choi Street 通菜街 & open-air market 露天市场",
+    "titleZh": "女人街 · 通菜街 · 露天市场",
+    "duration": "1 hr",
+    "details": "🚶 Walk and browse the street market.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "ladies-market",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-19-08",
+    "time": {
+     "start": "12:15",
+     "end": "12:45",
+     "approx": false,
+     "label": null
+    },
+    "title": "Street snacks – Fei Jie 肥姐小食 & Coconut King 椰汁大王",
+    "titleZh": "肥姐小食 · 椰汁大王",
+    "duration": "30 min",
+    "details": "🚶 Skewers and fresh coconut drinks. Save room for lunch.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [
+     "fei-jie",
+     "coconut-king"
+    ],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-19-09",
+    "time": {
+     "start": "13:00",
+     "end": "14:00",
+     "approx": false,
+     "label": null
+    },
+    "title": "Lunch – Wah Sou Café 华嫂冰室",
+    "titleZh": "华嫂冰室",
+    "duration": "1 hr",
+    "details": "Hong Kong-style café. Confirm which branch.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "wah-sou-cafe",
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-19-10",
+    "time": {
+     "start": "14:00",
+     "end": "14:40",
+     "approx": false,
+     "label": null
+    },
+    "title": "Mong Kok 旺角 → Causeway Bay 铜锣湾",
+    "titleZh": "旺角 · 铜锣湾",
+    "duration": "40 min",
+    "details": "🚇 MTR to Causeway Bay.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [],
+    "modes": [
+     "metro"
+    ],
+    "kind": "transport"
+   },
+   {
+    "id": "2026-12-19-11",
+    "time": {
+     "start": "14:40",
+     "end": "15:10",
+     "approx": false,
+     "label": null
+    },
+    "title": "Causeway Bay 铜锣湾 → Bakehouse",
+    "titleZh": "铜锣湾",
+    "duration": "30 min",
+    "details": "🚋 Ding Ding tram 叮叮车.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "bakehouse",
+    "optionIds": [],
+    "modes": [
+     "tram"
+    ],
+    "kind": "transport"
+   },
+   {
+    "id": "2026-12-19-12",
+    "time": {
+     "start": "15:10",
+     "end": "15:40",
+     "approx": false,
+     "label": null
+    },
+    "title": "Bakehouse egg tarts",
+    "titleZh": null,
+    "duration": "30 min",
+    "details": "Famous sourdough egg tarts. Confirm which branch (the Wan Chai shop is on the tram line).",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "bakehouse",
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-19-13",
+    "time": {
+     "start": "15:40",
+     "end": "16:15",
+     "approx": false,
+     "label": null
+    },
+    "title": "Bakehouse → Central 中环",
+    "titleZh": "中环",
+    "duration": "35 min",
+    "details": "🚋 Ding Ding tram on to Central.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [],
+    "modes": [
+     "tram"
+    ],
+    "kind": "transport"
+   },
+   {
+    "id": "2026-12-19-14",
+    "time": {
+     "start": "16:15",
+     "end": "17:15",
+     "approx": false,
+     "label": null
+    },
+    "title": "Mid-Levels Escalator 半山扶梯 & graffiti wall 涂鸦墙",
+    "titleZh": "半山扶梯 · 涂鸦墙",
+    "duration": "1 hr",
+    "details": "🚶 Ride the Central–Mid-Levels escalator and see the street murals on the way.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "mid-levels-escalator",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-19-15",
+    "time": {
+     "start": "17:15",
+     "end": "18:45",
+     "approx": false,
+     "label": null
+    },
+    "title": "Sunset open-top bus tour 落日飞车",
+    "titleZh": "落日飞车",
+    "duration": "1.5 hr",
+    "details": "Open-top sightseeing bus from Central at sunset (about 5:40 PM in December). Book ahead and confirm the departure time and pickup point.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "sunset-bus-tour",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-19-16",
+    "time": {
+     "start": "21:00",
+     "end": "23:00",
+     "approx": false,
+     "label": null
+    },
+    "title": "Bar Leone",
+    "titleZh": null,
+    "duration": "2 hr",
+    "details": "🍸 No. 1 on World's 50 Best Bars. Walk-in only, so expect a line; go early. Bridges Street 必列者士街, Central 中环. 🚕 Taxi back to the hotel after.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "bar-leone",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   }
+  ]
+ },
+ "2026-12-20": {
+  "city": "Hong Kong",
+  "cities": [
+   "Hong Kong",
    "Shenzhen"
   ],
   "items": [
+   {
+    "id": "2026-12-20-17",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "Morning"
+    },
+    "title": "Free morning",
+    "titleZh": null,
+    "duration": null,
+    "details": "Sleep in, breakfast, wander nearby.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [],
+    "modes": [],
+    "kind": "activity"
+   },
+   {
+    "id": "2026-12-20-18",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "Around 12:00"
+    },
+    "title": "Nick & Brenda head to Shenzhen",
+    "titleZh": null,
+    "duration": null,
+    "details": "Nick & Brenda check out and go to Shenzhen; the Shenzhen plan starts this afternoon. Jassi & Lucky stay in Hong Kong on their own.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [],
+    "modes": [],
+    "kind": "activity"
+   },
    {
     "id": "2026-12-20-00",
     "time": {
@@ -915,8 +1332,8 @@
      "approx": false,
      "label": null
     },
-    "title": "Chongqing → Westin",
-    "titleZh": "抵达重庆",
+    "title": "Chongqing → Westin 威斯汀",
+    "titleZh": "威斯汀",
     "duration": null,
     "details": "Arrival night. Check in and settle down. The hotel is in the heart of Jiefangbei, so many restaurants and late-night food options are within walking distance.",
     "getThere": "🚕 Navigate: 重庆解放碑威斯汀酒店 / The Westin Chongqing Liberation Square",
@@ -938,9 +1355,9 @@
      "label": null
     },
     "title": "Jiefangbei 解放碑",
-    "titleZh": "解放碑附近",
+    "titleZh": "解放碑",
     "duration": "1h",
-    "details": "Chongqing’s main downtown commercial district, centered around the Liberation Monument. Think bright lights, malls, restaurants and busy pedestrian streets. Tonight: just find something easy to eat—xiaomian, wontons or pork-trotter soup—and get some rest.",
+    "details": "Chongqing's main downtown district around the Liberation Monument: bright lights, malls, restaurants and busy pedestrian streets. Tonight just find something easy to eat (xiaomian, wontons or pork-trotter soup) and get some rest.",
     "getThere": "🚶 Walk from hotel",
     "stars": 0,
     "badge": null,
@@ -960,19 +1377,19 @@
    {
     "id": "2026-12-24-02",
     "time": {
-     "start": "10:00",
+     "start": null,
      "end": null,
      "approx": false,
-     "label": null
+     "label": "With guide (any order)"
     },
-    "title": "Qixinggang 七星岗 + Tongyuanmen 通远门",
-    "titleZh": "七星岗",
-    "duration": "20–30min",
-    "details": "Qixinggang is the surrounding neighborhood and our strategic high-elevation starting point. Tongyuanmen is one of the surviving gates/sections of Chongqing’s historic city wall. Spend ~20 min seeing the old gate and wall. More importantly, starting here lets us walk downhill through old Chongqing instead of climbing uphill.",
-    "getThere": "🚕 Navigate specifically to 通远门城墙遗址公园 / Tongyuanmen City Wall Relic Site Park. Do NOT navigate directly to the lower entrance of Mountain City Trail.",
+    "title": "Liziba Monorail Viewing Platform 李子坝轻轨穿楼观景平台",
+    "titleZh": "李子坝轻轨穿楼观景平台",
+    "duration": "30min",
+    "details": "Guided day: the guide decides the order of today's stops. This is the famous spot where Line 2 trains run straight through a building. Watch 2–3 trains and take photos.",
+    "getThere": "🚕 Navigate to 李子坝单轨穿楼观景平台, not just \"Liziba Station\".",
     "stars": 0,
     "badge": null,
-    "placeId": "tongyuanmen",
+    "placeId": "liziba-platform",
     "optionIds": [],
     "modes": [],
     "kind": "destination"
@@ -980,19 +1397,19 @@
    {
     "id": "2026-12-24-03",
     "time": {
-     "start": "10:30",
-     "end": "12:30",
+     "start": null,
+     "end": null,
      "approx": false,
-     "label": null
+     "label": "With guide (any order)"
     },
-    "title": "Mountain City Trail 山城步道",
-    "titleZh": "山城步道",
-    "duration": "2h",
-    "details": "One of the best places to understand why Chongqing is called a “Mountain City.” This isn’t one attraction; it’s a route through old residential lanes, stone stairs, cliffs and viewpoints. See: old houses, Ren’ai Hall area, cliffside walkways, city walls and views through the layered old city. Take your time and keep moving downhill.",
-    "getThere": "🚶 Tongyuanmen → Consulate Lane → Ren’ai Hall area → Shancheng Trail → downhill toward Shibati",
+    "title": "Eling Plank Walk 鹅岭栈道",
+    "titleZh": "鹅岭栈道",
+    "duration": "1h",
+    "details": "Cliffside walkway around Eling with views over the Yuzhong peninsula and the rivers.",
+    "getThere": "With guide",
     "stars": 0,
     "badge": null,
-    "placeId": "shancheng-trail",
+    "placeId": "eling-plank-walk",
     "optionIds": [],
     "modes": [],
     "kind": "destination"
@@ -1000,39 +1417,96 @@
    {
     "id": "2026-12-24-04",
     "time": {
-     "start": "12:30",
-     "end": "13:30",
+     "start": null,
+     "end": null,
      "approx": false,
-     "label": null
+     "label": "With guide (any order)"
     },
-    "title": "Chongqing Xiaomian 重庆小面",
-    "titleZh": "重庆小面",
+    "title": "Eling Testbed 2 鹅岭二厂",
+    "titleZh": "鹅岭二厂",
     "duration": "1h",
-    "details": "Try one of Chongqing’s signature everyday foods: spicy noodles seasoned with chili oil, Sichuan pepper, garlic, scallions and other condiments. A much more everyday/local meal than hotpot.",
-    "getThere": "Choose 十八梯邓凳面 / 李板凳面 depending on where you finish the walk.",
+    "details": "Old printing factory turned creative park: murals, cafés, small shops and rooftop city views.",
+    "getThere": "With guide",
     "stars": 0,
     "badge": null,
-    "placeId": null,
-    "optionIds": [
-     "deng-deng-mian",
-     "li-ban-deng-mian"
-    ],
+    "placeId": "eling-testbed-2",
+    "optionIds": [],
     "modes": [],
-    "kind": "meal"
+    "kind": "destination"
    },
    {
     "id": "2026-12-24-05",
     "time": {
-     "start": "13:30",
-     "end": "14:30",
-     "approx": false,
+     "start": "12:30",
+     "end": null,
+     "approx": true,
      "label": null
     },
-    "title": "Shibati / Eighteen Steps 十八梯",
+    "title": "Lunch: Mafangwan No. 66 Jianghu Cuisine 马房湾66号江湖菜",
+    "titleZh": "马房湾66号江湖菜",
+    "duration": "1h15m",
+    "details": "Jianghu cuisine: bold, spicy Chongqing home-style dishes, served family-style.",
+    "getThere": "With guide",
+    "stars": 0,
+    "badge": null,
+    "placeId": "mafangwan-66",
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-24-06",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "With guide (any order)"
+    },
+    "title": "Ciqikou Ancient Town 磁器口古镇",
+    "titleZh": "磁器口古镇",
+    "duration": "1.5h",
+    "details": "Old riverside town with stone lanes, traditional houses and lots of street snacks. Can get crowded.",
+    "getThere": "With guide",
+    "stars": 0,
+    "badge": null,
+    "placeId": "ciqikou-ancient-town",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-24-07",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "With guide (any order)"
+    },
+    "title": "Kuixing Tower 魁星楼",
+    "titleZh": "魁星楼",
+    "duration": "30min",
+    "details": "Famous \"8D\" building: the ground floor on one side is the 22nd floor on the other side.",
+    "getThere": "With guide",
+    "stars": 0,
+    "badge": null,
+    "placeId": "kuixing-tower",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-24-08",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "With guide (any order)"
+    },
+    "title": "Shibati 十八梯",
     "titleZh": "十八梯",
     "duration": "1h",
-    "details": "A historic stairway neighborhood that connected Chongqing’s upper and lower city. It has now been extensively restored into an old-town commercial district. Do: walk the stone stair streets, photograph old-style roofs against skyscrapers, browse briefly and get a drink/snack if something looks good. It’s quite commercial and can be crowded, so 1 hour is enough for us.",
-    "getThere": "🚶 Continue downhill into Shibati. No taxi needed.",
+    "details": "Historic stairway neighborhood that linked Chongqing's upper and lower city, now restored with shops and snacks.",
+    "getThere": "With guide",
     "stars": 0,
     "badge": null,
     "placeId": "shibati",
@@ -1041,46 +1515,42 @@
     "kind": "destination"
    },
    {
-    "id": "2026-12-24-06",
-    "time": {
-     "start": "15:00",
-     "end": "17:30",
-     "approx": false,
-     "label": null
-    },
-    "title": "Westin",
-    "titleZh": "威斯汀",
-    "duration": "2.5h",
-    "details": "Hotel break: shower, pool, nap.",
-    "getThere": "🚕 Shibati → hotel",
-    "stars": 0,
-    "badge": null,
-    "placeId": "hotel-westin-cq",
-    "optionIds": [],
-    "modes": [],
-    "kind": "hotel"
-   },
-   {
-    "id": "2026-12-24-07",
+    "id": "2026-12-24-09",
     "time": {
      "start": "18:30",
-     "end": "20:30",
-     "approx": false,
+     "end": null,
+     "approx": true,
      "label": null
     },
-    "title": "Jiefangbei + Hotpot",
-    "titleZh": "解放碑附近",
+    "title": "Dinner: Hotpot 火锅",
+    "titleZh": "火锅",
     "duration": "2h",
-    "details": "First Chongqing hotpot night. Choose Chunhong / Lianjie / Dongma depending on wait time. Afterward, casually walk around Jiefangbei. No need to make Jiefangbei a separate sightseeing destination because you’re staying here.",
-    "getThere": "🚶 From hotel",
+    "details": "Chongqing hotpot night. Restaurant to be decided.",
+    "getThere": null,
     "stars": 0,
     "badge": null,
-    "placeId": "jiefangbei",
-    "optionIds": [
-     "chunhong-hotpot",
-     "lianjie-hotpot",
-     "dongma-hotpot"
-    ],
+    "placeId": null,
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-24-10",
+    "time": {
+     "start": "21:30",
+     "end": null,
+     "approx": true,
+     "label": null
+    },
+    "title": "Late-night snack 夜宵",
+    "titleZh": "夜宵",
+    "duration": "1h",
+    "details": "Late-night food. Place to be decided.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [],
     "modes": [],
     "kind": "meal"
    }
@@ -1093,140 +1563,18 @@
   ],
   "items": [
    {
-    "id": "2026-12-25-08",
-    "time": {
-     "start": "10:00",
-     "end": null,
-     "approx": false,
-     "label": null
-    },
-    "title": "Huangjueya 黄桷垭",
-    "titleZh": "黄桷垭",
-    "duration": "30min drive",
-    "details": "Today is designed around the same principle: car uphill → walk downhill. Huangjueya sits high on Nanshan and gives us the correct starting elevation.",
-    "getThere": "🚕 Navigate to 黄桷垭老街 / Huangjueya Old Street. Important: taxi UP the mountain; don’t start Huangge Ancient Trail from the bottom.",
-    "stars": 0,
-    "badge": null,
-    "placeId": "huangjueya-old-street",
-    "optionIds": [],
-    "modes": [
-     "taxi"
-    ],
-    "kind": "transport"
-   },
-   {
-    "id": "2026-12-25-09",
-    "time": {
-     "start": "10:30",
-     "end": "11:30",
-     "approx": false,
-     "label": null
-    },
-    "title": "Huangjueya Old Street 黄桷垭老街",
-    "titleZh": "Huangjueya Old Street",
-    "duration": "1h",
-    "details": "A small historic neighborhood on Nanshan with stone lanes, traditional Bayu-style houses, small shops and teahouses. It’s quieter and more local-feeling than Shibati. Do: wander the old street, see the historic houses and enjoy the slower neighborhood atmosphere.",
-    "getThere": "🚶 Walk around old street",
-    "stars": 0,
-    "badge": null,
-    "placeId": "huangjueya-old-street",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-25-10",
-    "time": {
-     "start": "11:30",
-     "end": "13:00",
-     "approx": false,
-     "label": null
-    },
-    "title": "Huangge Ancient Trail 黄葛古道",
-    "titleZh": "Huangge Ancient Road",
-    "duration": "1.5h",
-    "details": "A historic stone mountain route once used to connect the riverside with settlements on Nanshan. Today it’s a shaded walking trail with old stone steps, huge Huangge trees and remnants of the old route. Do: enjoy the forest, old paving and historic mountain-road atmosphere. We’re walking top → bottom, not hiking up.",
-    "getThere": "🚶 Huangjueya → Huangge Ancient Trail → downhill. Follow signs toward lower Nan’an. Skip Laojundong 老君洞.",
-    "stars": 0,
-    "badge": null,
-    "placeId": "huangge-ancient-trail",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
     "id": "2026-12-25-11",
     "time": {
-     "start": "13:00",
-     "end": "14:00",
+     "start": null,
+     "end": null,
      "approx": false,
-     "label": null
-    },
-    "title": "Lunch",
-    "titleZh": "午饭",
-    "duration": "1h",
-    "details": "No destination restaurant necessary. This is intentionally a flexible local lunch.",
-    "getThere": "Eat somewhere convenient after coming down",
-    "stars": 0,
-    "badge": null,
-    "placeId": null,
-    "optionIds": [],
-    "modes": [],
-    "kind": "meal"
-   },
-   {
-    "id": "2026-12-25-12",
-    "time": {
-     "start": "14:00",
-     "end": "15:30",
-     "approx": false,
-     "label": null
-    },
-    "title": "Rest / Café",
-    "titleZh": "酒店 / 咖啡",
-    "duration": "1.5h",
-    "details": "Sit down and recover. Don’t turn the itinerary into a walking marathon.",
-    "getThere": "Find café or return toward hotel depending on energy",
-    "stars": 0,
-    "badge": null,
-    "placeId": null,
-    "optionIds": [],
-    "modes": [],
-    "kind": "activity"
-   },
-   {
-    "id": "2026-12-25-13",
-    "time": {
-     "start": "16:00",
-     "end": "17:15",
-     "approx": false,
-     "label": null
-    },
-    "title": "Longmenhao Old Street 龙门浩老街",
-    "titleZh": "龙门浩老街",
-    "duration": "1h15m",
-    "details": "A restored historic hillside district on the south bank of the Yangtze. The area combines early-20th-century buildings, Chongqing-style hillside lanes and excellent views toward Yuzhong. Do: wander through the old buildings and terraces and photograph Dongshuimen Bridge + Yuzhong skyline.",
-    "getThere": "🚕 Navigate: 龙门浩老街",
-    "stars": 0,
-    "badge": null,
-    "placeId": "longmenhao-old-street",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-25-14",
-    "time": {
-     "start": "17:15",
-     "end": "18:45",
-     "approx": false,
-     "label": null
+     "label": "Morning (any order)"
     },
     "title": "Xiahaoli 下浩里",
     "titleZh": "下浩里",
-    "duration": "1.5h",
-    "details": "A revitalized hillside residential neighborhood of narrow lanes, stairs, courtyards and old houses. It’s more about atmosphere than landmarks. Do: wander, find a café, photograph the old houses and stay through golden hour → blue hour.",
-    "getThere": "🚶 Continue between Longmenhao/Xiahaoli; follow the downhill direction rather than repeatedly climbing between levels.",
+    "duration": "1h",
+    "details": "Revitalized hillside neighborhood of narrow lanes, stairs and old houses on the south bank.",
+    "getThere": "🚕 South bank (Nan'an)",
     "stars": 0,
     "badge": null,
     "placeId": "xiahaoli",
@@ -1235,27 +1583,232 @@
     "kind": "destination"
    },
    {
-    "id": "2026-12-25-15",
+    "id": "2026-12-25-12",
     "time": {
-     "start": "19:00",
-     "end": "20:30",
+     "start": null,
+     "end": null,
      "approx": false,
+     "label": "Morning (any order)"
+    },
+    "title": "Longmenhao Old Street 龙门浩老街",
+    "titleZh": "龙门浩老街",
+    "duration": "1h",
+    "details": "Restored historic hillside district on the south bank of the Yangtze with views of the Yuzhong skyline.",
+    "getThere": "🚶 Next to Xiahaoli",
+    "stars": 0,
+    "badge": null,
+    "placeId": "longmenhao-old-street",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-25-13",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "Morning (any order)"
+    },
+    "title": "Danzishi Square 弹子石广场",
+    "titleZh": "弹子石广场",
+    "duration": "45min",
+    "details": "South-bank riverside area with old-street style buildings and views across to Chaotianmen.",
+    "getThere": "🚶/🚕 Along the south bank",
+    "stars": 0,
+    "badge": null,
+    "placeId": "danzishi-square",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-25-14",
+    "time": {
+     "start": "12:30",
+     "end": null,
+     "approx": true,
      "label": null
     },
-    "title": "Jianghu Cuisine / Taro Chicken",
-    "titleZh": "江湖菜 / 芋儿鸡",
-    "duration": "1.5h",
-    "details": "Tonight try a different side of Chongqing food: Jianghu cuisine 江湖菜 or spicy chicken with taro 芋儿鸡, rather than another hotpot.",
-    "getThere": "🚕 Dinner according to whichever restaurant is most convenient",
+    "title": "Lunch options: Jiujiu Douhua 九九豆花馆 / Li Bandeng Noodles 李板凳面 / Luo'erhu Noodles 洛尔湖面馆",
+    "titleZh": "九九豆花馆 · 李板凳面 · 洛尔湖面馆",
+    "duration": "1h",
+    "details": "Pick one: savory douhua (soft tofu) with spicy dip and rice, or Chongqing noodles.",
+    "getThere": null,
     "stars": 0,
     "badge": null,
     "placeId": null,
     "optionIds": [
-     "guihuo-taro-chicken",
-     "niefacai-jianghu"
+     "jiujiu-douhua",
+     "li-ban-deng-mian",
+     "luoerhu-noodles"
     ],
     "modes": [],
     "kind": "meal"
+   },
+   {
+    "id": "2026-12-25-15",
+    "time": {
+     "start": "14:00",
+     "end": null,
+     "approx": true,
+     "label": null
+    },
+    "title": "Luohan Temple 罗汉寺",
+    "titleZh": "罗汉寺",
+    "duration": "45min",
+    "details": "Quiet Buddhist temple in the middle of downtown, known for its hall of arhat statues.",
+    "getThere": "🚕 Navigate: 罗汉寺",
+    "stars": 0,
+    "badge": null,
+    "placeId": "luohan-temple",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-25-16",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "After the temple"
+    },
+    "title": "Wadingding Café 瓦顶顶",
+    "titleZh": "瓦顶顶",
+    "duration": "45min",
+    "details": "Café at Luohan Temple. Coffee break.",
+    "getThere": "🚶 At Luohan Temple",
+    "stars": 0,
+    "badge": null,
+    "placeId": "wadingding-cafe",
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-25-17",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "Afternoon"
+    },
+    "title": "Sanyangzi Desserts 三样子甜品",
+    "titleZh": "三样子甜品",
+    "duration": "30min",
+    "details": "Dessert stop.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "sanyangzi-desserts",
+    "optionIds": [],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-25-18",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "Afternoon"
+    },
+    "title": "Baixiangju 白象居",
+    "titleZh": "白象居",
+    "duration": "45min",
+    "details": "Famous example of Chongqing's vertical city: a real residential building with street access on high floors, next to the Yangtze cable car. Be respectful; people live here.",
+    "getThere": "🚕/🚶 Navigate: 白象居",
+    "stars": 0,
+    "badge": null,
+    "placeId": "baixiangju",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-25-19",
+    "time": {
+     "start": null,
+     "end": null,
+     "approx": false,
+     "label": "Late afternoon"
+    },
+    "title": "Shancheng Lane 山城巷",
+    "titleZh": "山城巷",
+    "duration": "1h",
+    "details": "Hillside lane of old buildings and cliffside paths with river views.",
+    "getThere": "🚶",
+    "stars": 0,
+    "badge": null,
+    "placeId": "shancheng-lane",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-25-20",
+    "time": {
+     "start": "18:30",
+     "end": null,
+     "approx": true,
+     "label": null
+    },
+    "title": "Dinner options: Shancheng 22 Sichuan Restaurant 山城22川菜馆 / Nie Facai Jianghu Cuisine 聂发财江湖菜 / Chen Pangzi Hotpot 陈胖子火锅",
+    "titleZh": "山城22川菜馆 · 聂发财江湖菜 · 陈胖子火锅",
+    "duration": "1.5h",
+    "details": "Pick one.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [
+     "shancheng-22",
+     "niefacai-jianghu",
+     "chen-pangzi-hotpot"
+    ],
+    "modes": [],
+    "kind": "meal"
+   },
+   {
+    "id": "2026-12-25-21",
+    "time": {
+     "start": "20:00",
+     "end": null,
+     "approx": true,
+     "label": null
+    },
+    "title": "Night views 夜景 （千厮门）",
+    "titleZh": "夜景 （千厮门）",
+    "duration": "1h",
+    "details": "Chongqing skyline lit up at night.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "qiansimen-bridge",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-25-22",
+    "time": {
+     "start": "21:30",
+     "end": null,
+     "approx": true,
+     "label": null
+    },
+    "title": "Massage 按摩",
+    "titleZh": "按摩",
+    "duration": "1.5h",
+    "details": "Foot or body massage to end the day.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": null,
+    "optionIds": [],
+    "modes": [],
+    "kind": "activity"
    }
   ]
  },
@@ -1266,21 +1819,21 @@
   ],
   "items": [
    {
-    "id": "2026-12-26-16",
+    "id": "2026-12-26-23",
     "time": {
-     "start": "09:00",
+     "start": "10:00",
      "end": null,
      "approx": false,
      "label": null
     },
-    "title": "Westin → Geleshan 歌乐山",
-    "titleZh": "威斯汀 → 歌乐山",
-    "duration": "40–50min",
-    "details": "This is your main history morning. Skip Ciqikou so the day doesn’t become too crowded or exhausting.",
-    "getThere": "🚕 Navigate directly to 渣滓洞 / Zhazidong",
+    "title": "Huangjueya 黄桷垭",
+    "titleZh": "黄桷垭",
+    "duration": "30min drive",
+    "details": "Car uphill, then walk downhill. Huangjueya sits high on Nanshan.",
+    "getThere": "🚕 Navigate to 黄桷垭老街. Taxi UP the mountain; don't start the trail from the bottom.",
     "stars": 0,
     "badge": null,
-    "placeId": "zhazidong",
+    "placeId": "huangjueya-old-street",
     "optionIds": [],
     "modes": [
      "taxi"
@@ -1288,149 +1841,84 @@
     "kind": "transport"
    },
    {
-    "id": "2026-12-26-17",
+    "id": "2026-12-26-24",
     "time": {
-     "start": "10:00",
-     "end": "11:15",
-     "approx": false,
-     "label": null
-    },
-    "title": "Zhazidong 渣滓洞",
-    "titleZh": "渣滓洞",
-    "duration": "1h15m",
-    "details": "A former detention/prison site associated with Chongqing’s wartime and revolutionary history. This is not a scenic attraction—the value is understanding the history. Do: see the former cells, compound and exhibits and use the English audio guide so you understand the stories behind the site.",
-    "getThere": "Start here. Use the official English audio guide.",
-    "stars": 0,
-    "badge": null,
-    "placeId": "zhazidong",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-26-18",
-    "time": {
-     "start": "11:15",
+     "start": "10:30",
      "end": "11:30",
      "approx": false,
      "label": null
     },
-    "title": "Zhazidong → Baigongguan",
-    "titleZh": "渣滓洞 → 白公馆",
-    "duration": "15min",
-    "details": "These two sites are commonly visited together, but they are separate complexes on Geleshan. Save your legs for the sites themselves.",
-    "getThere": "🚌 Scenic-area shuttle or 🚕 taxi. Don’t walk just to prove you can—the terrain is hilly.",
+    "title": "Huangjueya Old Street 黄桷垭老街",
+    "titleZh": "黄桷垭老街",
+    "duration": "1h",
+    "details": "Small historic neighborhood on Nanshan with stone lanes, traditional houses, small shops and teahouses. Quieter and more local than Shibati.",
+    "getThere": "🚶 Walk around the old street",
     "stars": 0,
     "badge": null,
-    "placeId": "baigongguan",
-    "optionIds": [],
-    "modes": [
-     "bus",
-     "taxi"
-    ],
-    "kind": "transport"
-   },
-   {
-    "id": "2026-12-26-19",
-    "time": {
-     "start": "11:30",
-     "end": "12:45",
-     "approx": false,
-     "label": null
-    },
-    "title": "Baigongguan 白公馆",
-    "titleZh": "Bai Mansion Prison Site",
-    "duration": "1h15m",
-    "details": "Originally a private villa and later used as a detention facility. Do: walk through the former prison rooms/cells and historical displays. Together with Zhazidong, this gives much better context to the political and wartime history associated with Chongqing’s Hongyan sites.",
-    "getThere": "Navigate: 白公馆",
-    "stars": 0,
-    "badge": null,
-    "placeId": "baigongguan",
+    "placeId": "huangjueya-old-street",
     "optionIds": [],
     "modes": [],
     "kind": "destination"
    },
    {
-    "id": "2026-12-26-20",
+    "id": "2026-12-26-25",
     "time": {
-     "start": "13:00",
-     "end": "14:00",
+     "start": "11:30",
+     "end": "13:00",
      "approx": false,
      "label": null
     },
-    "title": "Shapingba Lunch 沙坪坝",
-    "titleZh": "午饭",
-    "duration": "1h",
-    "details": "Simple lunch. Don’t make this another sightseeing stop.",
-    "getThere": "🚕 Head toward Shapingba / Liziba direction",
+    "title": "Huangge Ancient Trail 黄葛古道",
+    "titleZh": "黄葛古道",
+    "duration": "1.5h",
+    "details": "Historic stone trail that once linked the riverside with Nanshan: old steps, huge Huangge trees, shady forest. We walk top to bottom.",
+    "getThere": "🚶 Huangjueya → Huangge Ancient Trail → downhill. Skip Laojundong 老君洞.",
     "stars": 0,
     "badge": null,
-    "placeId": null,
+    "placeId": "huangge-ancient-trail",
+    "optionIds": [],
+    "modes": [],
+    "kind": "destination"
+   },
+   {
+    "id": "2026-12-26-26",
+    "time": {
+     "start": "13:00",
+     "end": null,
+     "approx": true,
+     "label": null
+    },
+    "title": "Lunch options: Wai Hotpot 歪火锅 / noodles 面",
+    "titleZh": "歪火锅 · 面",
+    "duration": "1h",
+    "details": "Pick one after coming down the trail.",
+    "getThere": null,
+    "stars": 0,
+    "badge": null,
+    "placeId": "wai-hotpot",
     "optionIds": [],
     "modes": [],
     "kind": "meal"
    },
    {
-    "id": "2026-12-26-21",
-    "time": {
-     "start": "14:30",
-     "end": "15:00",
-     "approx": false,
-     "label": null
-    },
-    "title": "Liziba 李子坝",
-    "titleZh": "Liziba Viewing Platform",
-    "duration": "30min",
-    "details": "The famous spot where CRT Line 2 trains pass through a building. The dedicated platform gives you the classic view from below. Do: watch 2–3 trains, take photos/video and leave. It’s visually fun but doesn’t require an hour.",
-    "getThere": "🚕 Navigate specifically to 李子坝单轨穿楼观景平台 / Liziba Monorail Through-Building Viewing Platform — not simply “Liziba Station.”",
-    "stars": 0,
-    "badge": null,
-    "placeId": "liziba-platform",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-26-22",
-    "time": {
-     "start": "15:30",
-     "end": "18:00",
-     "approx": false,
-     "label": null
-    },
-    "title": "Westin",
-    "titleZh": "威斯汀",
-    "duration": "2.5h",
-    "details": "Proper afternoon break: pool, shower, nap. No E’ling / Testbed 2.",
-    "getThere": "🚕 Liziba → hotel",
-    "stars": 0,
-    "badge": null,
-    "placeId": "hotel-westin-cq",
-    "optionIds": [],
-    "modes": [],
-    "kind": "hotel"
-   },
-   {
-    "id": "2026-12-26-23",
+    "id": "2026-12-26-27",
     "time": {
      "start": "18:30",
-     "end": "21:00",
-     "approx": false,
+     "end": null,
+     "approx": true,
      "label": null
     },
-    "title": "Guanyinqiao 观音桥",
-    "titleZh": "观音桥",
-    "duration": "2.5h",
-    "details": "One of Chongqing’s biggest modern commercial/nightlife districts—malls, restaurants, street food, lights and lots of young locals. This isn’t about historic architecture. Do: walk around, people-watch, browse shops and have dinner at Chen Pangzi Hotpot 陈胖子火锅.",
-    "getThere": "🚕 Navigate to 观音桥步行街",
+    "title": "Dinner: Taoyuan Hotpot 桃源火锅",
+    "titleZh": "桃源火锅",
+    "duration": "2h",
+    "details": null,
+    "getThere": null,
     "stars": 0,
     "badge": null,
-    "placeId": "guanyinqiao",
-    "optionIds": [
-     "chen-pangzi-hotpot"
-    ],
+    "placeId": "taoyuan-hotpot",
+    "optionIds": [],
     "modes": [],
-    "kind": "destination"
+    "kind": "meal"
    }
   ]
  },
@@ -1441,103 +1929,21 @@
   ],
   "items": [
    {
-    "id": "2026-12-27-24",
-    "time": {
-     "start": "10:30",
-     "end": "11:30",
-     "approx": false,
-     "label": null
-    },
-    "title": "Baixiangju 白象居",
-    "titleZh": "白象居",
-    "duration": "1h",
-    "details": "A famous example of Chongqing’s extreme vertical urban design. Because it’s built into a steep hillside, different exits connect to streets at dramatically different elevations. Do: experience the confusing floor/street relationships and look for views toward Dongshuimen Bridge and the Yangtze River Cableway.",
-    "getThere": "🚕 Navigate: 白象居. Remember this is a real residential complex—be respectful and don’t block residents.",
-    "stars": 0,
-    "badge": null,
-    "placeId": "baixiangju",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-27-25",
-    "time": {
-     "start": "12:00",
-     "end": "13:15",
-     "approx": false,
-     "label": null
-    },
-    "title": "Jiujiu Douhua 九九豆花馆",
-    "titleZh": "九九豆花馆",
-    "duration": "1h15m",
-    "details": "Try savory douhua (soft tofu) + spicy dipping sauce + rice, preferably with a couple of homestyle dishes. This gives you a very different Chongqing meal from hotpot/noodles.",
-    "getThere": "🚕/🚶 depending on branch",
-    "stars": 0,
-    "badge": null,
-    "placeId": "jiujiu-douhua",
-    "optionIds": [],
-    "modes": [],
-    "kind": "meal"
-   },
-   {
-    "id": "2026-12-27-26",
-    "time": {
-     "start": "13:30",
-     "end": "17:00",
-     "approx": false,
-     "label": null
-    },
-    "title": "Westin",
-    "titleZh": "威斯汀",
-    "duration": "3.5h",
-    "details": "Long break before your final night: nap, pool, spa or shopping around Jiefangbei.",
-    "getThere": "🚕 Return to hotel",
-    "stars": 0,
-    "badge": null,
-    "placeId": "hotel-westin-cq",
-    "optionIds": [],
-    "modes": [],
-    "kind": "hotel"
-   },
-   {
-    "id": "2026-12-27-27",
-    "time": {
-     "start": "17:15",
-     "end": "17:45",
-     "approx": false,
-     "label": null
-    },
-    "title": "Chongqing Grand Theatre 重庆大剧院",
-    "titleZh": "威斯汀 → Chongqing Grand Theatre",
-    "duration": "30min transfer",
-    "details": "A large modern performing-arts building on the Jiangbei side of the Jialing River. We’re not really coming for the theatre itself—it’s our landmark/access point for the riverfront opposite Hongyadong.",
-    "getThere": "🚕 Navigate to 重庆大剧院, NOT Hongyadong.",
-    "stars": 0,
-    "badge": null,
-    "placeId": "chongqing-grand-theatre",
-    "optionIds": [],
-    "modes": [
-     "taxi"
-    ],
-    "kind": "transport"
-   },
-   {
     "id": "2026-12-27-28",
     "time": {
-     "start": "17:45",
-     "end": "19:30",
+     "start": null,
+     "end": null,
      "approx": false,
-     "label": null
+     "label": "Flexible"
     },
-    "title": "Grand Theatre Riverfront / Jiangbeizui 江滩",
-    "titleZh": "大剧院江滩 / 江北嘴江边",
-    "duration": "1h45m",
-    "details": "⭐ One of the most important scenic stops. From this side of the river you get the whole Chongqing composition instead of being trapped inside it: Qiansimen Bridge + Hongyadong + layered Yuzhong skyline. Do: arrive in daylight, walk along the river, then watch the city transition through sunset → blue hour → night.",
-    "getThere": "🚶 From Grand Theatre, walk down toward the riverfront.",
+    "title": "Guanyinqiao 观音桥 （bar/tea at night）",
+    "titleZh": "观音桥",
+    "duration": "3h",
+    "details": "One of Chongqing's biggest modern shopping and nightlife districts: malls, restaurants, street food and lights.",
+    "getThere": "🚕 Navigate to 观音桥步行街",
     "stars": 0,
     "badge": null,
-    "placeId": "jiangbeizui-riverfront",
+    "placeId": "guanyinqiao",
     "optionIds": [],
     "modes": [],
     "kind": "destination"
@@ -1545,62 +1951,22 @@
    {
     "id": "2026-12-27-29",
     "time": {
-     "start": "19:30",
-     "end": "20:00",
-     "approx": false,
-     "label": null
-    },
-    "title": "Hongyadong 洪崖洞",
-    "titleZh": "洪崖洞对岸夜景",
-    "duration": "30min",
-    "details": "Hongyadong is a large cliffside sightseeing/commercial complex inspired by traditional Chongqing diaojiaolou (stilt-house) architecture. It is built vertically into the hillside and becomes dramatically illuminated at night. For us: the exterior is the attraction. Photograph it from across the river; don’t fight the crowds inside.",
-    "getThere": "Stay on the opposite/Jiangbei side of the river. Do NOT navigate into Hongyadong.",
-    "stars": 0,
-    "badge": "View Only",
-    "placeId": "hongyadong",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-27-30",
-    "time": {
-     "start": "20:00",
-     "end": "20:45",
-     "approx": false,
-     "label": null
-    },
-    "title": "Qiansimen Bridge 千厮门大桥",
-    "titleZh": "千厮门大桥",
-    "duration": "0–45min",
-    "details": "The large road-and-rail cable-stayed bridge immediately beside Hongyadong, connecting Jiangbeizui with Yuzhong. Walking across gives constantly changing views of Hongyadong, the Jialing River and the skyline. The important thing is that we’re crossing one-way toward your hotel, not walking over and then back again.",
-    "getThere": "OPTIONAL. If pedestrian traffic looks reasonable: walk Jiangbei → Qiansimen Bridge → Yuzhong. If packed: skip it and taxi back.",
-    "stars": 0,
-    "badge": null,
-    "placeId": "qiansimen-bridge",
-    "optionIds": [],
-    "modes": [],
-    "kind": "destination"
-   },
-   {
-    "id": "2026-12-27-31",
-    "time": {
-     "start": "21:00",
+     "start": null,
      "end": null,
      "approx": false,
-     "label": null
+     "label": "Flexible"
     },
-    "title": "Jiefangbei 解放碑",
-    "titleZh": "解放碑",
+    "title": "Rest at Westin 威斯汀",
+    "titleZh": "威斯汀",
     "duration": null,
-    "details": "You’re back in downtown Chongqing. Finish with something casual: BBQ, xiaomian, wontons or roasted rabbit, then walk back to the hotel.",
-    "getThere": "🚶 Qiansimen Bridge → Jiefangbei → Westin",
+    "details": "Easy day: pool, nap, spa.",
+    "getThere": null,
     "stars": 0,
     "badge": null,
-    "placeId": "jiefangbei",
+    "placeId": "hotel-westin-cq",
     "optionIds": [],
     "modes": [],
-    "kind": "destination"
+    "kind": "hotel"
    }
   ]
  },
@@ -1611,7 +1977,7 @@
   ],
   "items": [
    {
-    "id": "2026-12-28-32",
+    "id": "2026-12-28-30",
     "time": {
      "start": null,
      "end": null,
@@ -1619,10 +1985,10 @@
      "label": "Morning"
     },
     "title": "Westin → Departure",
-    "titleZh": "威斯汀",
+    "titleZh": null,
     "duration": null,
-    "details": "Sleep in, breakfast, pack and leave. No sightseeing scheduled so the final morning stays stress-free.",
-    "getThere": "🚕 Hotel → airport/train station",
+    "details": "Sleep in, breakfast, pack and leave. No sightseeing so the last morning stays stress-free.",
+    "getThere": "🚕 Hotel → airport",
     "stars": 0,
     "badge": null,
     "placeId": null,

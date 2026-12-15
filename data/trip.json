@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-09-27T21:46:19-07:00",
+ "generatedAt": "2026-12-14T18:12:19-08:00",
  "title": "China Trip 2026",
  "travelers": [
   {
@@ -20,7 +20,6 @@
    "tzLabel": "PT"
   },
   "Hong Kong": {
-   "planStatus": "coming",
    "short": "HK",
    "color": "#0F8A7E",
    "zh": "香港",
@@ -106,8 +105,8 @@
     }
    ],
    "legIds": [],
-   "hasPlan": false,
-   "weather": null,
+   "hasPlan": true,
+   "weather": "59F - 68F (based on annual average)",
    "note": null
   },
   {
@@ -124,14 +123,14 @@
     }
    ],
    "legIds": [],
-   "hasPlan": false,
-   "weather": null,
+   "hasPlan": true,
+   "weather": "59F - 68F (based on annual average)",
    "note": null
   },
   {
    "date": "2026-12-20",
-   "city": "Shenzhen",
-   "label": "Shenzhen",
+   "city": "Hong Kong",
+   "label": "Hong Kong → Shenzhen",
    "groups": [
     {
      "city": "Shenzhen",
@@ -150,7 +149,7 @@
     "leg-2026-12-20-hong-kong-shenzhen"
    ],
    "hasPlan": true,
-   "weather": "55F - 70F (based on annual average)",
+   "weather": "59F - 68F (based on annual average)",
    "note": "Nick & Brenda start Shenzhen today. Jassi & Lucky are still in Hong Kong."
   },
   {
